@@ -13,3 +13,17 @@ class UserResponse(BaseModel):
 
     class Config:
         from_attributes = True
+
+class UserSignup(BaseModel):
+    name: str
+    email: str
+    password: str
+    role: str = "student"        
+
+class UserLogin(BaseModel):
+    email: str
+    password: str
+
+class Token(BaseModel):
+    access_token: str
+    token_type: str = "bearer"

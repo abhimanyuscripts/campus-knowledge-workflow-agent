@@ -8,3 +8,4 @@ class User(Base):
     name = Column(String, nullable=False)
     email = Column(String, unique=True, nullable=False)
     role = Column(String, nullable=False, default="student")
+    hashed_password = Column(String, nullable=False)
